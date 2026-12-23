@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tawakkul posts</title>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Lora:ital@0;1&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>tailwind.config={theme:{extend:{colors:{teal:'#0f4c4a',gold:'#e3a53a',paper:'#f2f6f4',ink:'#14302f'},fontFamily:{head:['Marcellus','serif'],body:['Lora','serif']}}}}</script>
+</head>
+<body class="bg-paper text-ink font-body">
+<header class="bg-teal text-white text-center px-4 pt-10">
+  <div class="max-w-xl mx-auto border-2 border-b-0 border-gold rounded-t-full px-6 pt-20 pb-9">
+    <h1 class="font-head text-4xl sm:text-6xl">Tawakkul posts</h1>
+    <p class="italic mt-3">Hayotim, kitoblarim, maqsadlarim va ko‘nglimdagi hikoyalar</p>
+  </div>
+</header>
+<main class="max-w-5xl mx-auto px-4 py-6">
+  <nav id="nav" class="flex flex-wrap justify-center gap-2 mb-8"></nav>
+  <div id="grid" class="grid gap-7 sm:grid-cols-2 lg:grid-cols-3"></div>
+  <p id="empty" class="text-center py-8"></p>
+</main>
+<dialog id="read" class="w-11/12 max-w-2xl rounded-2xl p-6 bg-white text-ink backdrop:bg-black/70">
+  <small id="meta"></small>
+  <h2 id="title" class="font-head text-3xl"></h2>
+  <img id="img" alt="" class="w-full rounded-lg my-4">
+  <div id="text" class="whitespace-pre-wrap break-words leading-8"></div>
+  <form method="dialog"><button class="mt-5 bg-gold rounded-full px-5 py-2">Yopish</button></form>
+</dialog>
+<script src="app.js"></script>
+</body>
+</html>
